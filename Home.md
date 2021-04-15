@@ -1,0 +1,2 @@
+First we want to design a minimum viable airplane.
+This consists of the [Airframe](https://github.com/Dicey-Machinery/Stratogoose-Proto-1/issues/2), [Engine](https://github.com/Dicey-Machinery/Stratogoose-Proto-1/issues/3), [Bus](https://github.com/Dicey-Machinery/Stratogoose-Proto-1/issues/4), and [Radio](https://github.com/Dicey-Machinery/Stratogoose-Proto-1/issues/5).
